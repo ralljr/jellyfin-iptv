@@ -1,10 +1,10 @@
 {
   "matched_playlist_ids": 169,
-  "programmes": 3100,
-  "placeholder_programmes": 38273,
+  "programmes": 2911,
+  "placeholder_programmes": 38435,
   "placeholder_channels": 849,
   "total_guide_channels": 849,
-  "placeholder_through_utc": "2026-12-02T13:00:00+00:00",
+  "placeholder_through_utc": "2026-12-02T14:00:00+00:00",
   "schedule_through_utc": "2026-12-01T09:30:00+00:00",
   "source": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/us.xml"
 }
