@@ -1,7 +1,7 @@
 {
-  "source_entries": 1559,
-  "kept_entries": 861,
-  "refreshed_pluto_entries": 170,
+  "source_entries": 1517,
+  "kept_entries": 849,
+  "refreshed_pluto_entries": 169,
   "unmatched_pluto_channels": [
     "CBS News 24/7 (720p)",
     "Comedy Central Animation",
@@ -9,6 +9,7 @@
     "Farscape",
     "Garfield and Friends",
     "Girlfriends Films",
+    "Gordon Ramsay's Hell's Kitchen",
     "Iron Chef",
     "Nash Bridges (720p)",
     "Pluto TV Sanctuary",
@@ -20,14 +21,13 @@
     "Weeds & Nurse Jackie (720p)"
   ],
   "removed_by_reason": {
-    "religious channel": 130,
-    "local station outside Iowa/Kansas City": 429,
+    "religious channel": 131,
+    "local station outside Iowa/Kansas City": 400,
     "affiliate location outside selection or unspecified": 5,
-    "non-English; English subtitles unverified": 135
+    "non-English; English subtitles unverified": 133
   },
   "local_channels": [
     "Ace TV KCKS-LD (720p)",
-    "CBS KCCI (720p)",
     "MNT KCTV (1080p) [Geo-blocked]",
     "NBC KSHB-TV (1080p)"
   ],
@@ -124,11 +124,6 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "ABC.us@KOATTV",
-      "name": "ABC KOAT-TV (720p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
       "id": "ABC.us@KRGVTV",
       "name": "ABC KRGV-TV (720p)",
       "reason": "local station outside Iowa/Kansas City"
@@ -139,6 +134,11 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
+      "id": "ABC.us@KTRKTV",
+      "name": "ABC KTRK-TV (1080p)",
+      "reason": "local station outside Iowa/Kansas City"
+    },
+    {
       "id": "ABC.us@KXXV",
       "name": "ABC KXXV (1080p)",
       "reason": "local station outside Iowa/Kansas City"
@@ -146,11 +146,6 @@
     {
       "id": "ABC.us@WBAYTV",
       "name": "ABC WBAY-TV (1080p) [Geo-blocked]",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "ABC.us@WBBJTV",
-      "name": "ABC WBBJ-TV (432p)",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
@@ -175,37 +170,12 @@
     },
     {
       "id": "ABC.us@WFTV",
-      "name": "ABC WFTV (720p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "ABC.us@WISNTV",
-      "name": "ABC WISN-TV (720p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "ABC.us@WJLATV",
-      "name": "ABC WJLA-TV (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "ABC.us@WLOS",
-      "name": "ABC WLOS (1080p)",
+      "name": "ABC WFTV (1080p) [Geo-blocked]",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
       "id": "ABC.us@WMARTV",
       "name": "ABC WMAR-TV (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "ABC.us@WMURTV",
-      "name": "ABC WMUR-TV (720p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "ABC.us@WPDETV",
-      "name": "ABC WPDE-TV (1080p)",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
@@ -216,16 +186,6 @@
     {
       "id": "ABC.us@WSOCTV",
       "name": "ABC WSOC-TV (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "ABC.us@WSYX",
-      "name": "ABC WSYX (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "ABC.us@WTNH",
-      "name": "ABC WTNH (720p)",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
@@ -344,11 +304,6 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "AFVEspanol.us@SD",
-      "name": "AFV Espanol (720p) [Not 24/7]",
-      "reason": "non-English; English subtitles unverified"
-    },
-    {
       "id": "Akaku53.us@SD",
       "name": "Akaku 53 (1080p)",
       "reason": "local station outside Iowa/Kansas City"
@@ -436,6 +391,11 @@
     {
       "id": "AMCenEspanol.us@SD",
       "name": "AMC en Espanol (1080p)",
+      "reason": "non-English; English subtitles unverified"
+    },
+    {
+      "id": "AmericaTeVe.us@SD",
+      "name": "America TeVe (1080p)",
       "reason": "non-English; English subtitles unverified"
     },
     {
@@ -754,11 +714,6 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "CBS.us@KUTV",
-      "name": "CBS KUTV (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
       "id": "CBS.us@KWTVDT",
       "name": "CBS KWTV-DT (720p) [Not 24/7]",
       "reason": "local station outside Iowa/Kansas City"
@@ -804,18 +759,8 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "CBS.us@WKRCTV",
-      "name": "CBS WKRC-TV (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
       "id": "CBS.us@WKYTTV",
       "name": "CBS WKYT-TV (1080p) [Geo-blocked]",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "CBS.us@WPEC",
-      "name": "CBS WPEC (1080p)",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
@@ -831,11 +776,6 @@
     {
       "id": "CBS.us@WVLTTV",
       "name": "CBS WVLT-TV (1080p) [Geo-blocked]",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "CBS.us@WWMT",
-      "name": "CBS WWMT (1080p)",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
@@ -1339,18 +1279,8 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "Fox.us@KMPHTV",
-      "name": "Fox (United States) KMPH-TV (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
       "id": "Fox.us@KMSPTV",
       "name": "Fox (United States) KMSP-TV (1080p) [Geo-blocked]",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "Fox.us@KOKHTV",
-      "name": "Fox (United States) KOKH-TV (1080p)",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
@@ -1394,13 +1324,13 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "Fox.us@WBFF",
-      "name": "Fox (United States) WBFF (1080p)",
+      "id": "Fox.us@WBRC",
+      "name": "Fox (United States) WBRC (1080p) [Geo-blocked]",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "Fox.us@WBRC",
-      "name": "Fox (United States) WBRC (1080p) [Geo-blocked]",
+      "id": "Fox.us@WDRB",
+      "name": "Fox (United States) WDRB (1080p)",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
@@ -2039,6 +1969,11 @@
       "reason": "religious channel"
     },
     {
+      "id": "MaawjTV.af@SD",
+      "name": "Maawj TV (1080p)",
+      "reason": "non-English; English subtitles unverified"
+    },
+    {
       "id": "MajestadTV.us@SD",
       "name": "Majestad TV (480p) [Not 24/7]",
       "reason": "religious channel"
@@ -2174,11 +2109,6 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "MNT.us@WCIV",
-      "name": "MNT WCIV (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
       "id": "MNT.us@WFLD",
       "name": "MNT WFLD (1080p)",
       "reason": "local station outside Iowa/Kansas City"
@@ -2304,18 +2234,8 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "NBC.us@KSBW",
-      "name": "NBC KSBW (720p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
       "id": "NBC.us@KSBY",
       "name": "NBC KSBY (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "NBC.us@KSNV",
-      "name": "NBC KSNV (1080p)",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
@@ -2329,11 +2249,6 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "NBC.us@WBALTV",
-      "name": "NBC WBAL-TV (720p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
       "id": "NBC.us@WBTSCD",
       "name": "NBC WBTS-CD (1080p)",
       "reason": "local station outside Iowa/Kansas City"
@@ -2342,11 +2257,6 @@
       "id": "NBC.us@West",
       "name": "NBC West (720p)",
       "reason": "affiliate location outside selection or unspecified"
-    },
-    {
-      "id": "NBC.us@WGAL",
-      "name": "NBC WGAL (720p)",
-      "reason": "local station outside Iowa/Kansas City"
     },
     {
       "id": "NBC.us@WGBATV",
@@ -2359,11 +2269,6 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "NBC.us@WJACTV",
-      "name": "NBC WJAC-TV (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
       "id": "NBC.us@WJAR",
       "name": "NBC WJAR (1080p)",
       "reason": "local station outside Iowa/Kansas City"
@@ -2371,11 +2276,6 @@
     {
       "id": "NBC.us@WKYC",
       "name": "NBC WKYC (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "NBC.us@WLIO",
-      "name": "NBC WLIO (720p) [Not 24/7]",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
@@ -2399,11 +2299,6 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "NBC.us@WOAITV",
-      "name": "NBC WOAI-TV (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
       "id": "NBC.us@WPTVTV",
       "name": "NBC WPTV-TV (1080p)",
       "reason": "local station outside Iowa/Kansas City"
@@ -2414,11 +2309,6 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "NBC.us@WRDELD",
-      "name": "NBC WRDE-LD (720p) [Not 24/7]",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
       "id": "NBC.us@WSMVTV",
       "name": "NBC WSMV-TV (1080p) [Geo-blocked]",
       "reason": "local station outside Iowa/Kansas City"
@@ -2426,11 +2316,6 @@
     {
       "id": "NBC.us@WTMJTV",
       "name": "NBC WTMJ-TV (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "NBC.us@WTOVTV",
-      "name": "NBC WTOV-TV (1080p)",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
@@ -2809,6 +2694,11 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
+      "id": "RealLifeNetwork.us@HD",
+      "name": "Real Life Network (1080p)",
+      "reason": "religious channel"
+    },
+    {
       "id": "RedADvenirTV.bo@KSCE",
       "name": "RedADvenir TV KSCE (360p)",
       "reason": "non-English; English subtitles unverified"
@@ -3099,21 +2989,6 @@
       "reason": "non-English; English subtitles unverified"
     },
     {
-      "id": "Telemundo.us@KNSD",
-      "name": "Telemundo KNSD (1080p) [Not 24/7]",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "Telemundo.us@WCAU",
-      "name": "Telemundo WCAU (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "Telemundo.us@WTMOCD",
-      "name": "Telemundo WTMO-CD (720p)",
-      "reason": "non-English; English subtitles unverified"
-    },
-    {
       "id": "TelemundoAlDia.us@HD",
       "name": "Telemundo Al Dia (720p)",
       "reason": "non-English; English subtitles unverified"
@@ -3149,18 +3024,8 @@
       "reason": "local station outside Iowa/Kansas City"
     },
     {
-      "id": "TheCW.us@KTNVTV",
-      "name": "The CW KTNV-TV (1080p)",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
       "id": "TheCW.us@KWCHDT",
       "name": "The CW KWCH-DT (1080p) [Geo-blocked]",
-      "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "TheCW.us@WAVE",
-      "name": "The CW WAVE (1080p) [Geo-blocked]",
       "reason": "local station outside Iowa/Kansas City"
     },
     {
@@ -3237,11 +3102,6 @@
       "id": "TNTInternational.ru@SD",
       "name": "TNT International SD (480p)",
       "reason": "non-English; English subtitles unverified"
-    },
-    {
-      "id": "TrueCrimeNetwork.us@WCVBTV",
-      "name": "True Crime Network WCVB-TV (720p)",
-      "reason": "local station outside Iowa/Kansas City"
     },
     {
       "id": "TUDN.us@SD",
@@ -3487,16 +3347,6 @@
       "id": "WWONTVChannel48.us@SD",
       "name": "WWON-TV Channel 48",
       "reason": "local station outside Iowa/Kansas City"
-    },
-    {
-      "id": "XITENuevoLatino.us@SD",
-      "name": "XITE Nuevo Latino (1080p)",
-      "reason": "non-English; English subtitles unverified"
-    },
-    {
-      "id": "XITESiempreLatino.us@SD",
-      "name": "XITE Siempre Latino (1080p)",
-      "reason": "non-English; English subtitles unverified"
     },
     {
       "id": "YouDotGov.us@SD",
